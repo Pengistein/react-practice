@@ -1,11 +1,11 @@
 import { CheckoutHeader } from './CheckoutHeader.jsx';
 import './CheckoutPage.css';
-
+import cartFavicon from '../../assets/images/cart-favicon.png';
 export function CheckoutPage() {
   return (
     <>
     <title>Checkout</title>
-    <link rel="icon" type="image/svg+xml" href="/cart-favicon.png" />
+    <link rel="icon" type="image/svg+xml" href={cartFavicon} />
       <CheckoutHeader />
       <div className="checkout-page">
         <div className="page-title">Review your order</div>

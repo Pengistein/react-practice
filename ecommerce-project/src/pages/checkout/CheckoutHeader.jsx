@@ -1,5 +1,6 @@
 import './CheckoutHeader.css';
 import { Link } from 'react-router';
+import CheckoutLock from '../../assets/images/icons/checkout-lock-icon.png';
 export function CheckoutHeader(){
   return (
     <div className="checkout-header">
@@ -17,7 +18,7 @@ export function CheckoutHeader(){
           </div>
 
           <div className="checkout-header-right-section">
-            <img src="images/icons/checkout-lock-icon.png" />
+            <img src={CheckoutLock} alt="Checkout Lock" />
           </div>
         </div>
       </div>
