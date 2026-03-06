@@ -5,7 +5,7 @@ export function NotFound(){
   return (
     <>
     <title>404 Page not found</title>
-    <Header />
+    <Header cart={cart} />
     <div className="error-container">
       <h1 className="error-message">404 Error: Page Not Found</h1>
     </div>
