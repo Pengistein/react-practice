@@ -1,7 +1,7 @@
 import './NotFound.css';
 import {Header} from '../components/Header';
 
-export function NotFound(){
+export function NotFound({cart}){
   return (
     <>
     <title>404 Page not found</title>
