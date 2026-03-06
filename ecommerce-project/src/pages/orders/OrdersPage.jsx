@@ -1,9 +1,9 @@
 import axios from 'axios';
 import { useState, useEffect, Fragment } from 'react';
-import { Header } from '../components/Header.jsx';
+import { Header } from '../../components/Header.jsx';
 import { Link } from 'react-router';
-import ordersFavicon from '../assets/images/orders-favicon.png';
-import { formatMoney } from '../utils/money.js';
+import ordersFavicon from '../../assets/images/orders-favicon.png';
+import { formatMoney } from '../../utils/money.js';
 import './OrdersPage.css';
 import dayjs from 'dayjs';
 export function OrdersPage({ cart }) {
