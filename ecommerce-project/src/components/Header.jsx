@@ -1,8 +1,14 @@
 import './Header.css';
-import { NavLink } from 'react-router';
+import { NavLink, useNavigate, useSearchParams } from 'react-router';
 import SearchIcon from '../assets/images/icons/search-icon.png';
 import CartIcon from '../assets/images/icons/cart-icon.png';
+import { useState } from 'react';
 export function Header({cart}) {
+  const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
+  const searchText = searchParams.get('search');
+  const [search, setSearch] = useState(searchText || '');
+
   let totalQuantity = 0;
   cart.forEach(cartItem => {
     totalQuantity += cartItem.quantity;
@@ -19,9 +25,12 @@ export function Header({cart}) {
       </div>
 
       <div className="middle-section">
-        <input className="search-bar" type="text" placeholder="Search" />
+        <input className="search-bar" type="text" placeholder="Search" value={search} onChange={(event) => setSearch(event.target.value)} />
 
-        <button className="search-button">
+        <button className="search-button" onClick={()=>{
+          navigate(`/?search=${search}`);
+          
+        }}>
           <img className="search-icon" src={SearchIcon} />
         </button>
       </div>
